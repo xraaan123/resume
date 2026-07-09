@@ -2,7 +2,7 @@
 
 Personal resume website. Content lives in Supabase, edited directly via the Supabase **Table Editor** (no custom admin). Public site is read-only. Language: **English only**. Includes a **real "Download PDF" button** using `@react-pdf/renderer` (selectable text, direct file download). Formal/professional visual identity — deliberately different from any warm/playful design.
 
-Stack: Next.js 15 (App Router) · React 19 · TypeScript · Tailwind v4 · `@supabase/supabase-js` · `@react-pdf/renderer` · Vercel.
+Stack: Next.js 16 (App Router) · React 19 · TypeScript · Tailwind v4 · `@supabase/supabase-js` · `@react-pdf/renderer` · Vercel.
 
 ---
 
