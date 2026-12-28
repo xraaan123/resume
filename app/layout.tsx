@@ -1,16 +1,23 @@
 import type { Metadata } from "next";
-import { Inter, Source_Serif_4 } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 
-const sourceSerif = Source_Serif_4({
+// Local files (same ones the PDF uses): next/font/google failed the Turbopack build
+const sourceSerif = localFont({
   variable: "--font-source-serif-4",
-  subsets: ["latin"],
-  weight: ["400", "600"],
+  src: [
+    { path: "../public/fonts/SourceSerif4-Regular.woff", weight: "400" },
+    { path: "../public/fonts/SourceSerif4-SemiBold.woff", weight: "600" },
+  ],
 });
 
-const inter = Inter({
+const inter = localFont({
   variable: "--font-inter",
-  subsets: ["latin"],
+  src: [
+    { path: "../public/fonts/Inter-Regular.woff", weight: "400" },
+    { path: "../public/fonts/Inter-SemiBold.woff", weight: "600" },
+    { path: "../public/fonts/Inter-Bold.woff", weight: "700" },
+  ],
 });
 
 export const metadata: Metadata = {
